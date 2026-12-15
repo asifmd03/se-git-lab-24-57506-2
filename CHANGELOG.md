@@ -1,2 +1,2 @@
-Updated : Created staff account 
-
+- T-01: Added Admin login to the dashboard (user story and acceptance criteria)
+- T-02: Created staff account
